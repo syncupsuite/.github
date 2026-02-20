@@ -1,0 +1,55 @@
+name: Theme Contribution Proposal
+description: Propose a new culturally-grounded theme for @syncupsuite/themes
+labels: ["theme-contribution", "design"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose a new theme for the @syncupsuite/themes package.
+        Read the contribution guide before submitting: [CONTRIBUTING.md](https://github.com/syncupsuite/themes/blob/main/CONTRIBUTING.md)
+
+  - type: input
+    id: theme_name
+    attributes:
+      label: Proposed Theme Name
+      placeholder: "e.g., Nordic Modern, Meiji Industrial"
+    validations:
+      required: true
+
+  - type: input
+    id: theme_slug
+    attributes:
+      label: Theme Slug (kebab-case)
+      placeholder: "e.g., nordic-modern"
+    validations:
+      required: true
+
+  - type: textarea
+    id: cultural_context
+    attributes:
+      label: Cultural Context
+      description: What is the cultural tradition, era, or aesthetic this theme draws from? What is its historical significance?
+    validations:
+      required: true
+
+  - type: textarea
+    id: seed_colors
+    attributes:
+      label: Proposed Seed Colors
+      description: |
+        List 3-5 historically-verifiable seed colors with provenance references.
+        Format: Color name | Hex | Cultural source / reference
+      placeholder: |
+        Gustavian Blue | #4A6F8A | Swedish Gustavian interior, 18th century
+        Birch White | #F5F0E8 | Scandinavian birch bark, traditional craft
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Contribution Checklist
+      options:
+        - label: I have read the theme contribution guide
+        - label: All seed colors have provenance references I can provide
+        - label: I am prepared to implement or collaborate on implementation

@@ -1,0 +1,49 @@
+name: Bug Report
+description: Report a bug in a SyncupSuite project
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please fill out the sections below.
+
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project is this about?
+      options:
+        - "@syncupsuite/themes (npm package)"
+        - "webplatform4sync (Claude Code plugin)"
+        - "BrandSyncUp"
+        - "LegalSyncUp"
+        - "Other / unsure"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: What happened? What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Install ...
+        2. Run ...
+        3. See error ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: |
+        - OS: macOS 14 / Ubuntu 22.04
+        - Node: 22.x
+        - Package version: @syncupsuite/themes@0.2.2

@@ -1,0 +1,51 @@
+name: Feature Request
+description: Suggest a new feature or improvement for a SyncupSuite project
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. Please describe what you need and why.
+
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project is this for?
+      options:
+        - "@syncupsuite/themes (npm package)"
+        - "webplatform4sync (Claude Code plugin)"
+        - "BrandSyncUp"
+        - "LegalSyncUp"
+        - "Other / unsure"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: What problem are you trying to solve? What's the current limitation?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe what you'd like to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any workarounds or alternative approaches you've tried or considered?
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched existing issues to confirm this isn't a duplicate
+        - label: This request is scoped to a specific project (not a general question)
